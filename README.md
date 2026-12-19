@@ -13,10 +13,7 @@ Welcome to my portfolio! Here, you’ll find a variety of personal projects. Fee
 - December 2025 – Present
 
 ### Data Scientist - KarHub
-- August 2025 – December 2025
-
-### Mid-level AI Engineer – KarHub
-- March 2025 – August 2025
+- March 2025 – December 2025
 
 ### AI/ML Engineer – Compass UOL
 - February 2024 – March 2025
